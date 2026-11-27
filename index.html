@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jungle Path Archive — Historical early-jungle route stats</title>
+    <meta
+      name="description"
+      content="Post-game statistics for League of Legends jungle routing. Historical Match-V5 minute snapshots only — not a live tracker."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true"></div>
+    <header class="top">
+      <p class="eyebrow">League of Legends · post-game stats</p>
+      <h1>Jungle Path Archive</h1>
+      <p class="lede">
+        A desktop statistics tool that studies first-five-minute jungle routes from
+        historical ranked games — so players can learn common early clears from public
+        match history.
+      </p>
+    </header>
+
+    <main>
+      <section class="panel">
+        <h2>What it shows</h2>
+        <ul>
+          <li>Ranked Solo/Duo games where the looked-up player was jungle</li>
+          <li>Minute 0–5 position snapshots from Match-V5 timelines</li>
+          <li>Recurring early-route patterns grouped by side (blue / red)</li>
+          <li>Optional filter to one champion’s jungle games</li>
+        </ul>
+      </section>
+
+      <section class="panel">
+        <h2>What it does not do</h2>
+        <ul>
+          <li>No live game tracking or fog-of-war inference</li>
+          <li>No in-client overlay, automation, or gameplay assistance</li>
+          <li>No invented positions — only coordinates Riot already returns in timelines</li>
+        </ul>
+      </section>
+
+      <section class="panel wide">
+        <h2>Riot APIs used</h2>
+        <div class="apis">
+          <code>Account-V1</code>
+          <code>Match-V5</code>
+        </div>
+        <p>
+          Account-V1 resolves a Riot ID to a PUUID. Match-V5 provides match IDs, match
+          details, and timelines for queue 420. Responses may be cached on the user’s
+          device to reduce repeat traffic and respect rate limits.
+        </p>
+      </section>
+
+      <section class="panel wide">
+        <h2>Product status</h2>
+        <p>
+          Personal / small-scale Windows desktop stats product for educational analysis of
+          public match history. Not affiliated with Riot Games. League of Legends and Riot
+          Games are trademarks of Riot Games, Inc.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Verification landing page for the Riot Developer Portal product application.</p>
+      <p class="contact">Contact via the developer account that owns this product registration.</p>
+    </footer>
+  </body>
+</html>
